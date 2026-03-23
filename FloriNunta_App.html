@@ -417,6 +417,12 @@
         padding: 28px;
       }
 
+      .mobile-topbar,
+      .mobile-bottom-nav,
+      .mobile-menu-overlay {
+        display: none;
+      }
+
       .page-header {
         display: flex;
         align-items: flex-start;
@@ -984,8 +990,119 @@
         .sidebar {
           display: none;
         }
+        c .mobile-topbar {
+          display: flex;
+          position: sticky;
+          top: 0;
+          z-index: 120;
+          align-items: center;
+          justify-content: space-between;
+          gap: 12px;
+          margin: -12px -12px 16px;
+          padding: 12px 14px;
+          background: rgba(250, 248, 245, 0.96);
+          backdrop-filter: blur(10px);
+          border-bottom: 1px solid var(--border-light);
+        }
+        .mobile-topbar-title {
+          min-width: 0;
+        }
+        .mobile-topbar-page {
+          font-size: 1.2rem;
+          color: var(--text);
+        }
+        .mobile-topbar-sub {
+          font-size: 11px;
+          color: var(--text-muted);
+          text-transform: uppercase;
+          letter-spacing: 0.08em;
+        }
+        .mobile-brand {
+          font-family: "Cormorant Garamond", serif;
+          font-size: 1.25rem;
+          color: var(--rose-dark);
+          font-weight: 600;
+        }
+        .mobile-menu-overlay {
+          display: block;
+          position: fixed;
+          inset: 0;
+          background: rgba(44, 36, 32, 0.42);
+          z-index: 300;
+        }
+        .mobile-menu-sheet {
+          position: absolute;
+          top: 0;
+          right: 0;
+          width: min(88vw, 340px);
+          height: 100%;
+          background: var(--white);
+          box-shadow: -16px 0 40px rgba(44, 36, 32, 0.18);
+          padding: 18px 14px 24px;
+          overflow-y: auto;
+        }
+        .mobile-menu-header {
+          display: flex;
+          align-items: center;
+          justify-content: space-between;
+          gap: 12px;
+          margin-bottom: 14px;
+        }
+        .mobile-menu-user {
+          display: flex;
+          align-items: center;
+          gap: 10px;
+          padding: 12px;
+          border-radius: var(--r-md);
+          background: var(--cream);
+          margin-bottom: 14px;
+        }
+        .mobile-nav-list {
+          display: grid;
+          gap: 6px;
+        }
+        .mobile-bottom-nav {
+          display: grid;
+          grid-template-columns: repeat(5, 1fr);
+          gap: 6px;
+          position: fixed;
+          left: 10px;
+          right: 10px;
+          bottom: max(10px, env(safe-area-inset-bottom));
+          z-index: 140;
+          background: rgba(255, 255, 255, 0.96);
+          backdrop-filter: blur(10px);
+          border: 1px solid var(--border-light);
+          border-radius: 18px;
+          box-shadow: 0 12px 30px rgba(44, 36, 32, 0.12);
+          padding: 8px;
+        }
+        .mobile-bottom-item {
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+          justify-content: center;
+          gap: 4px;
+          min-height: 52px;
+          border-radius: 12px;
+          background: transparent;
+          color: var(--text-muted);
+          font-size: 10px;
+          font-weight: 500;
+          text-align: center;
+          padding: 4px 2px;
+        }
+        .mobile-bottom-item.active {
+          background: var(--rose-light);
+          color: var(--rose-dark);
+        }
+        .mobile-bottom-icon {
+          font-size: 16px;
+          line-height: 1;
+        }
         .main-content {
           margin-left: 0;
+          padding: 12px 12px 94px;
         }
         .grid-2,
         .grid-3,
@@ -994,6 +1111,92 @@
         }
         .form-row {
           grid-template-columns: 1fr;
+        }
+        .form-row-3 {
+          grid-template-columns: 1fr;
+        }
+        .page-header {
+          flex-direction: column;
+          align-items: stretch;
+          margin-bottom: 18px;
+        }
+        .page-title {
+          font-size: 1.7rem;
+        }
+        .page-subtitle {
+          font-size: 12px;
+        }
+        .card {
+          padding: 16px;
+          border-radius: var(--r-md);
+        }
+        .card-sm {
+          padding: 12px 14px;
+        }
+        .stats-grid {
+          gap: 10px;
+        }
+        .stat-card {
+          padding: 14px 16px;
+        }
+        .stat-value {
+          font-size: 1.7rem;
+        }
+        .modal-overlay {
+          padding: 0;
+          align-items: flex-end;
+        }
+        .modal,
+        .modal-lg {
+          max-width: 100%;
+          max-height: 92vh;
+          border-bottom-left-radius: 0;
+          border-bottom-right-radius: 0;
+        }
+        .modal-header,
+        .modal-body,
+        .modal-footer {
+          padding-left: 16px;
+          padding-right: 16px;
+        }
+        .modal-footer {
+          flex-direction: column-reverse;
+        }
+        .modal-footer .btn {
+          width: 100%;
+          justify-content: center;
+        }
+        .tabs {
+          overflow-x: auto;
+          padding-bottom: 4px;
+        }
+        .tab {
+          min-width: max-content;
+          white-space: nowrap;
+        }
+        .flex-between {
+          flex-direction: column;
+          align-items: flex-start;
+        }
+        .table-wrap {
+          margin: 0 -16px;
+          padding: 0 16px 4px;
+        }
+        table {
+          min-width: 640px;
+        }
+        .checklist-item {
+          align-items: flex-start;
+          gap: 12px;
+          padding: 12px 0;
+        }
+        .check-circle {
+          width: 24px;
+          height: 24px;
+          margin-top: 2px;
+        }
+        .login-card {
+          padding: 28px 20px;
         }
       }
 
@@ -1835,10 +2038,8 @@
         );
       }
 
-      // ======================== SIDEBAR ========================
-      function Sidebar({ user, page, onPage, onLogout }) {
-        const isAdmin = user.role === "admin";
-        const navItems = [
+      function getNavItems(isAdmin) {
+        return [
           { key: "dashboard", icon: "📊", label: "Dashboard" },
           { key: "projects", icon: "💍", label: "Proiecte" },
           { key: "calendar", icon: "📅", label: "Calendar" },
@@ -1855,6 +2056,12 @@
             : []),
           { key: "mywork", icon: "✅", label: "Sarcinile Mele" },
         ];
+      }
+
+      // ======================== SIDEBAR ========================
+      function Sidebar({ user, page, onPage, onLogout }) {
+        const isAdmin = user.role === "admin";
+        const navItems = getNavItems(isAdmin);
 
         return (
           <aside className="sidebar">
@@ -1902,6 +2109,129 @@
               </div>
             </div>
           </aside>
+        );
+      }
+
+      function MobileNav({
+        user,
+        page,
+        onPage,
+        onLogout,
+        menuOpen,
+        setMenuOpen,
+      }) {
+        const isAdmin = user.role === "admin";
+        const navItems = getNavItems(isAdmin);
+        const currentItem =
+          navItems.find((item) => item.key === page) ||
+          navItems.find((item) => item.key === "mywork") ||
+          navItems[0];
+        const primaryItems = isAdmin
+          ? ["dashboard", "projects", "inventory", "calendar"]
+          : ["mywork", "projects", "calendar", "flori"];
+        const bottomItems = primaryItems
+          .map((key) => navItems.find((item) => item.key === key))
+          .filter(Boolean);
+
+        function handlePage(nextPage) {
+          setMenuOpen(false);
+          onPage(nextPage);
+        }
+
+        return (
+          <>
+            <div className="mobile-topbar">
+              <div style={{ minWidth: 0 }}>
+                <div className="mobile-brand">FloriNuntă</div>
+                <div className="mobile-topbar-sub">
+                  {user.role === "admin" ? "Administrator" : "Lucrător"}
+                </div>
+              </div>
+              <div className="mobile-topbar-title">
+                <div className="mobile-topbar-page">
+                  {currentItem?.icon} {currentItem?.label}
+                </div>
+              </div>
+              <button
+                className="btn btn-secondary btn-sm"
+                onClick={() => setMenuOpen(true)}
+              >
+                Meniu
+              </button>
+            </div>
+
+            {menuOpen && (
+              <div
+                className="mobile-menu-overlay"
+                onClick={() => setMenuOpen(false)}
+              >
+                <div
+                  className="mobile-menu-sheet"
+                  onClick={(e) => e.stopPropagation()}
+                >
+                  <div className="mobile-menu-header">
+                    <div className="mobile-brand">Navigare</div>
+                    <button
+                      className="btn-icon"
+                      onClick={() => setMenuOpen(false)}
+                    >
+                      ✕
+                    </button>
+                  </div>
+                  <div className="mobile-menu-user">
+                    <div className="user-avatar">{user.avatar}</div>
+                    <div style={{ minWidth: 0, flex: 1 }}>
+                      <div className="user-name">{user.name}</div>
+                      <div className="user-role">
+                        {user.role === "admin" ? "Administrator" : "Lucrător"}
+                      </div>
+                    </div>
+                  </div>
+                  <div className="mobile-nav-list">
+                    {navItems.map((item) => (
+                      <button
+                        key={item.key}
+                        className={`nav-item ${page === item.key ? "active" : ""}`}
+                        onClick={() => handlePage(item.key)}
+                      >
+                        <span className="nav-icon">{item.icon}</span>
+                        <span>{item.label}</span>
+                      </button>
+                    ))}
+                  </div>
+                  <div style={{ marginTop: 16 }}>
+                    <button
+                      className="btn btn-secondary"
+                      style={{ width: "100%", justifyContent: "center" }}
+                      onClick={onLogout}
+                    >
+                      Deconectare
+                    </button>
+                  </div>
+                </div>
+              </div>
+            )}
+
+            <div className="mobile-bottom-nav">
+              {bottomItems.map((item) => (
+                <button
+                  key={item.key}
+                  className={`mobile-bottom-item ${page === item.key ? "active" : ""}`}
+                  onClick={() => handlePage(item.key)}
+                >
+                  <span className="mobile-bottom-icon">{item.icon}</span>
+                  <span>{item.label}</span>
+                </button>
+              ))}
+              <button
+                className="mobile-bottom-item"
+                onClick={() => setMenuOpen(true)}
+              >
+                <span className="mobile-bottom-icon">☰</span>
+                <span>Meniu</span>
+              </button>
+            </div>
+          </>
         );
       }
 
@@ -5122,23 +5452,31 @@
           return saved ? JSON.parse(saved) : null;
         });
         const [page, setPage] = useState("dashboard");
+        const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
         const toast = useToasts();
 
         function handleLogin(u) {
           setUser(u);
           sessionStorage.setItem("currentUser", JSON.stringify(u));
           setPage(u.role === "worker" ? "mywork" : "dashboard");
+          setMobileMenuOpen(false);
         }
 
         function handleLogout() {
           setUser(null);
           sessionStorage.removeItem("currentUser");
+          setMobileMenuOpen(false);
+        }
+
+        function handlePageChange(nextPage) {
+          setPage(nextPage);
+          setMobileMenuOpen(false);
         }
 
         if (!user) return <LoginPage onLogin={handleLogin} />;
 
         function renderPage() {
-          const props = { db, update, user, toast, onPage: setPage };
+          const props = { db, update, user, toast, onPage: handlePageChange };
           if (page === "dashboard") return <Dashboard {...props} />;
           if (page === "projects") return <ProjectsPage {...props} />;
           if (page === "calendar") return <CalendarPage {...props} />;
@@ -5173,8 +5511,16 @@
             <Sidebar
               user={user}
               page={page}
-              onPage={setPage}
+              onPage={handlePageChange}
               onLogout={handleLogout}
+            />
+            <MobileNav
+              user={user}
+              page={page}
+              onPage={handlePageChange}
+              onLogout={handleLogout}
+              menuOpen={mobileMenuOpen}
+              setMenuOpen={setMobileMenuOpen}
             />
             <main className="main-content">{renderPage()}</main>
             <ToastContainer toasts={toast.toasts} remove={toast.remove} />
