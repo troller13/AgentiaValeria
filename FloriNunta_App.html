@@ -417,12 +417,6 @@
         padding: 28px;
       }
 
-      .mobile-topbar,
-      .mobile-bottom-nav,
-      .mobile-menu-overlay {
-        display: none;
-      }
-
       .page-header {
         display: flex;
         align-items: flex-start;
@@ -990,119 +984,8 @@
         .sidebar {
           display: none;
         }
-        c .mobile-topbar {
-          display: flex;
-          position: sticky;
-          top: 0;
-          z-index: 120;
-          align-items: center;
-          justify-content: space-between;
-          gap: 12px;
-          margin: -12px -12px 16px;
-          padding: 12px 14px;
-          background: rgba(250, 248, 245, 0.96);
-          backdrop-filter: blur(10px);
-          border-bottom: 1px solid var(--border-light);
-        }
-        .mobile-topbar-title {
-          min-width: 0;
-        }
-        .mobile-topbar-page {
-          font-size: 1.2rem;
-          color: var(--text);
-        }
-        .mobile-topbar-sub {
-          font-size: 11px;
-          color: var(--text-muted);
-          text-transform: uppercase;
-          letter-spacing: 0.08em;
-        }
-        .mobile-brand {
-          font-family: "Cormorant Garamond", serif;
-          font-size: 1.25rem;
-          color: var(--rose-dark);
-          font-weight: 600;
-        }
-        .mobile-menu-overlay {
-          display: block;
-          position: fixed;
-          inset: 0;
-          background: rgba(44, 36, 32, 0.42);
-          z-index: 300;
-        }
-        .mobile-menu-sheet {
-          position: absolute;
-          top: 0;
-          right: 0;
-          width: min(88vw, 340px);
-          height: 100%;
-          background: var(--white);
-          box-shadow: -16px 0 40px rgba(44, 36, 32, 0.18);
-          padding: 18px 14px 24px;
-          overflow-y: auto;
-        }
-        .mobile-menu-header {
-          display: flex;
-          align-items: center;
-          justify-content: space-between;
-          gap: 12px;
-          margin-bottom: 14px;
-        }
-        .mobile-menu-user {
-          display: flex;
-          align-items: center;
-          gap: 10px;
-          padding: 12px;
-          border-radius: var(--r-md);
-          background: var(--cream);
-          margin-bottom: 14px;
-        }
-        .mobile-nav-list {
-          display: grid;
-          gap: 6px;
-        }
-        .mobile-bottom-nav {
-          display: grid;
-          grid-template-columns: repeat(5, 1fr);
-          gap: 6px;
-          position: fixed;
-          left: 10px;
-          right: 10px;
-          bottom: max(10px, env(safe-area-inset-bottom));
-          z-index: 140;
-          background: rgba(255, 255, 255, 0.96);
-          backdrop-filter: blur(10px);
-          border: 1px solid var(--border-light);
-          border-radius: 18px;
-          box-shadow: 0 12px 30px rgba(44, 36, 32, 0.12);
-          padding: 8px;
-        }
-        .mobile-bottom-item {
-          display: flex;
-          flex-direction: column;
-          align-items: center;
-          justify-content: center;
-          gap: 4px;
-          min-height: 52px;
-          border-radius: 12px;
-          background: transparent;
-          color: var(--text-muted);
-          font-size: 10px;
-          font-weight: 500;
-          text-align: center;
-          padding: 4px 2px;
-        }
-        .mobile-bottom-item.active {
-          background: var(--rose-light);
-          color: var(--rose-dark);
-        }
-        .mobile-bottom-icon {
-          font-size: 16px;
-          line-height: 1;
-        }
         .main-content {
           margin-left: 0;
-          padding: 12px 12px 94px;
         }
         .grid-2,
         .grid-3,
@@ -1111,92 +994,6 @@
         }
         .form-row {
           grid-template-columns: 1fr;
-        }
-        .form-row-3 {
-          grid-template-columns: 1fr;
-        }
-        .page-header {
-          flex-direction: column;
-          align-items: stretch;
-          margin-bottom: 18px;
-        }
-        .page-title {
-          font-size: 1.7rem;
-        }
-        .page-subtitle {
-          font-size: 12px;
-        }
-        .card {
-          padding: 16px;
-          border-radius: var(--r-md);
-        }
-        .card-sm {
-          padding: 12px 14px;
-        }
-        .stats-grid {
-          gap: 10px;
-        }
-        .stat-card {
-          padding: 14px 16px;
-        }
-        .stat-value {
-          font-size: 1.7rem;
-        }
-        .modal-overlay {
-          padding: 0;
-          align-items: flex-end;
-        }
-        .modal,
-        .modal-lg {
-          max-width: 100%;
-          max-height: 92vh;
-          border-bottom-left-radius: 0;
-          border-bottom-right-radius: 0;
-        }
-        .modal-header,
-        .modal-body,
-        .modal-footer {
-          padding-left: 16px;
-          padding-right: 16px;
-        }
-        .modal-footer {
-          flex-direction: column-reverse;
-        }
-        .modal-footer .btn {
-          width: 100%;
-          justify-content: center;
-        }
-        .tabs {
-          overflow-x: auto;
-          padding-bottom: 4px;
-        }
-        .tab {
-          min-width: max-content;
-          white-space: nowrap;
-        }
-        .flex-between {
-          flex-direction: column;
-          align-items: flex-start;
-        }
-        .table-wrap {
-          margin: 0 -16px;
-          padding: 0 16px 4px;
-        }
-        table {
-          min-width: 640px;
-        }
-        .checklist-item {
-          align-items: flex-start;
-          gap: 12px;
-          padding: 12px 0;
-        }
-        .check-circle {
-          width: 24px;
-          height: 24px;
-          margin-top: 2px;
-        }
-        .login-card {
-          padding: 28px 20px;
         }
       }
 
@@ -1359,8 +1156,139 @@
     <script type="text/babel">
       const { useState, useEffect, useCallback, useMemo, useRef } = React;
 
-      // ======================== DATABASE (localStorage) ========================
-      const DB_KEY = "florNunta_db";
+      // ╔══════════════════════════════════════════════════════════════════╗
+      // ║  SUPABASE CONFIG — înlocuiește cu datele tale                   ║
+      // ║  1. Mergi la https://supabase.com → New Project                 ║
+      // ║  2. Settings → API → copiază URL și anon key                    ║
+      // ║  3. Rulează SQL-ul din ghidul de setup (buton în app)           ║
+      // ╚══════════════════════════════════════════════════════════════════╝
+      const SUPABASE_URL = "https://cdcudemuywufxaoyxyjz.supabase.co"; // ex: https://xyzabc.supabase.co
+      const SUPABASE_KEY =
+        "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImNkY3VkZW11eXd1Znhhb3l4eWp6Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzQzMzAwMDAsImV4cCI6MjA4OTkwNjAwMH0.czO0PIoSvXfXWTxWUJ1Oo7Vp8tsbfH9chr5-MONOXa4";
+      const isConfigured =
+        SUPABASE_URL !== "https://cdcudemuywufxaoyxyjz.supabase.co" &&
+        SUPABASE_KEY !==
+          "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImNkY3VkZW11eXd1Znhhb3l4eWp6Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzQzMzAwMDAsImV4cCI6MjA4OTkwNjAwMH0.czO0PIoSvXfXWTxWUJ1Oo7Vp8tsbfH9chr5-MONOXa4";
+
+      // ── Supabase REST helpers ──────────────────────────────────────────
+      const SB = {
+        headers: () => ({
+          "Content-Type": "application/json",
+          apikey: SUPABASE_KEY,
+          Authorization: `Bearer ${SUPABASE_KEY}`,
+          Prefer: "return=representation",
+        }),
+
+        async select(table, query = "") {
+          const r = await fetch(`${SUPABASE_URL}/rest/v1/${table}?${query}`, {
+            headers: SB.headers(),
+          });
+          if (!r.ok) throw new Error(`SB select ${table}: ${r.status}`);
+          return r.json();
+        },
+
+        async upsert(table, data) {
+          const r = await fetch(`${SUPABASE_URL}/rest/v1/${table}`, {
+            method: "POST",
+            headers: {
+              ...SB.headers(),
+              Prefer: "resolution=merge-duplicates,return=representation",
+            },
+            body: JSON.stringify(Array.isArray(data) ? data : [data]),
+          });
+          if (!r.ok) {
+            const t = await r.text();
+            throw new Error(`SB upsert ${table}: ${r.status} ${t}`);
+          }
+          return r.json();
+        },
+
+        async del(table, id) {
+          const r = await fetch(
+            `${SUPABASE_URL}/rest/v1/${table}?id=eq.${id}`,
+            {
+              method: "DELETE",
+              headers: SB.headers(),
+            },
+          );
+          if (!r.ok) throw new Error(`SB delete ${table}: ${r.status}`);
+        },
+
+        async delWhere(table, col, val) {
+          const r = await fetch(
+            `${SUPABASE_URL}/rest/v1/${table}?${col}=eq.${val}`,
+            {
+              method: "DELETE",
+              headers: SB.headers(),
+            },
+          );
+          if (!r.ok) throw new Error(`SB delWhere ${table}: ${r.status}`);
+        },
+      };
+
+      // ── Load full DB from Supabase ─────────────────────────────────────
+      async function loadFromSupabase() {
+        const [users, products, projects, allocations, customEvents] =
+          await Promise.all([
+            SB.select("fn_users", "select=*"),
+            SB.select("fn_products", "select=*&order=category,name"),
+            SB.select("fn_projects", "select=*&order=event_date"),
+            SB.select("fn_allocations", "select=*"),
+            SB.select("fn_custom_events", "select=*&order=date"),
+          ]);
+
+        // Map snake_case → camelCase
+        return {
+          users: users.map((u) => ({
+            id: u.id,
+            name: u.name,
+            email: u.email,
+            password: u.password,
+            role: u.role,
+            avatar: u.avatar,
+          })),
+          products: products.map((p) => ({
+            id: p.id,
+            name: p.name,
+            category: p.category,
+            unit: p.unit,
+            totalStock: p.total_stock,
+            minStock: p.min_stock,
+            description: p.description || "",
+            image: p.image || null,
+          })),
+          projects: projects.map((p) => ({
+            id: p.id,
+            clientName: p.client_name,
+            venue: p.venue,
+            eventDate: p.event_date,
+            status: p.status,
+            workers: p.workers || [],
+            notes: p.notes || "",
+            prepDays: p.prep_days || 1,
+            guestCount: p.guest_count || 0,
+            createdAt: p.created_at,
+          })),
+          allocations: allocations.map((a) => ({
+            id: a.id,
+            projectId: a.project_id,
+            productId: a.product_id,
+            quantity: a.quantity,
+            notes: a.notes || "",
+          })),
+          customEvents: customEvents.map((e) => ({
+            id: e.id,
+            date: e.date,
+            title: e.title,
+            type: e.type,
+            notes: e.notes || "",
+            color: e.color || "#185FA5",
+          })),
+          history: [],
+        };
+      }
+
+      // ── Seed initial data ──────────────────────────────────────────────
 
       const SEED_DATA = {
         users: [
@@ -1398,7 +1326,6 @@
           },
         ],
         products: [
-          // Flori
           {
             id: "p1",
             name: "Trandafiri roșii",
@@ -1407,6 +1334,7 @@
             totalStock: 150,
             description: "Trandafiri proaspeți, lungime 50cm",
             minStock: 20,
+            image: null,
           },
           {
             id: "p2",
@@ -1416,6 +1344,7 @@
             totalStock: 80,
             description: "Bujori eleganti pentru aranjamente",
             minStock: 15,
+            image: null,
           },
           {
             id: "p3",
@@ -1425,6 +1354,7 @@
             totalStock: 60,
             description: "Crini orientali parfumați",
             minStock: 10,
+            image: null,
           },
           {
             id: "p4",
@@ -1434,6 +1364,7 @@
             totalStock: 40,
             description: "Hortensii voluminoase",
             minStock: 8,
+            image: null,
           },
           {
             id: "p5",
@@ -1443,8 +1374,8 @@
             totalStock: 200,
             description: "Ramuri decorative eucalipt",
             minStock: 30,
+            image: null,
           },
-          // Piloni
           {
             id: "p6",
             name: "Pilon alb 2m",
@@ -1453,6 +1384,7 @@
             totalStock: 12,
             description: "Pilon cilindric alb, 2 metri",
             minStock: 2,
+            image: null,
           },
           {
             id: "p7",
@@ -1462,6 +1394,7 @@
             totalStock: 8,
             description: "Pilon metalic auriu",
             minStock: 2,
+            image: null,
           },
           {
             id: "p8",
@@ -1471,8 +1404,8 @@
             totalStock: 4,
             description: "Arc pentru intrare ceremonial",
             minStock: 1,
+            image: null,
           },
-          // Vaze/Lumanari
           {
             id: "p9",
             name: "Vaze cristal înalt",
@@ -1481,6 +1414,7 @@
             totalStock: 30,
             description: "Vaze din cristal, h=40cm",
             minStock: 5,
+            image: null,
           },
           {
             id: "p10",
@@ -1490,6 +1424,7 @@
             totalStock: 200,
             description: "Lumânări de masă clasice",
             minStock: 30,
+            image: null,
           },
           {
             id: "p11",
@@ -1499,6 +1434,7 @@
             totalStock: 60,
             description: "Cu parfum de trandafir",
             minStock: 10,
+            image: null,
           },
           {
             id: "p12",
@@ -1508,8 +1444,8 @@
             totalStock: 50,
             description: "Vaze transparente h=20cm",
             minStock: 8,
+            image: null,
           },
-          // Lucruri frecvente
           {
             id: "p13",
             name: "Panglică satin albă",
@@ -1518,6 +1454,7 @@
             totalStock: 500,
             description: "Panglică 5cm lățime",
             minStock: 50,
+            image: null,
           },
           {
             id: "p14",
@@ -1527,6 +1464,7 @@
             totalStock: 300,
             description: "Set baloane decorative",
             minStock: 40,
+            image: null,
           },
           {
             id: "p15",
@@ -1536,6 +1474,7 @@
             totalStock: 25,
             description: "Confetti pentru masă",
             minStock: 5,
+            image: null,
           },
           {
             id: "p16",
@@ -1545,8 +1484,8 @@
             totalStock: 40,
             description: "Față de masă 3m lungime",
             minStock: 6,
+            image: null,
           },
-          // Stative lumanari
           {
             id: "p17",
             name: "Sfeșnic argintiu 3 brațe",
@@ -1555,6 +1494,7 @@
             totalStock: 20,
             description: "Sfeșnic elegant 3 brațe",
             minStock: 3,
+            image: null,
           },
           {
             id: "p18",
@@ -1564,6 +1504,7 @@
             totalStock: 15,
             description: "Candelabru pentru masă de 5 brațe",
             minStock: 2,
+            image: null,
           },
           {
             id: "p19",
@@ -1573,6 +1514,7 @@
             totalStock: 10,
             description: "Felinar decorativ pentru podea",
             minStock: 2,
+            image: null,
           },
         ],
         projects: [
@@ -1587,7 +1529,6 @@
               "Temă: flori albe și gold. Aranjament intrare cu arc floral.",
             prepDays: 2,
             guestCount: 150,
-            createdAt: new Date(Date.now() - 5 * 24 * 3600000).toISOString(),
           },
           {
             id: "proj2",
@@ -1599,20 +1540,6 @@
             notes: "Temă romantică: trandafiri roșii. 20 mese de 8 persoane.",
             prepDays: 1,
             guestCount: 160,
-            createdAt: new Date(Date.now() - 3 * 24 * 3600000).toISOString(),
-          },
-          {
-            id: "proj3",
-            clientName: "Diana & Alexandru Popa",
-            venue: "Vila Primăvara, Otopeni",
-            eventDate: new Date().toISOString().split("T")[0],
-            status: "prep",
-            workers: ["u3", "u4"],
-            notes:
-              "Nuntă în grădină. Stil boho. Mulți piloni cu flori atârnate.",
-            prepDays: 2,
-            guestCount: 100,
-            createdAt: new Date(Date.now() - 2 * 24 * 3600000).toISOString(),
           },
           {
             id: "proj4",
@@ -1626,7 +1553,6 @@
             notes: "Eveniment de lux. 250 invitați. Buget mare.",
             prepDays: 3,
             guestCount: 250,
-            createdAt: new Date(Date.now() - 24 * 3600000).toISOString(),
           },
           {
             id: "proj5",
@@ -1640,11 +1566,9 @@
             notes: "Nuntă finalizată cu succes.",
             prepDays: 1,
             guestCount: 120,
-            createdAt: new Date(Date.now() - 20 * 24 * 3600000).toISOString(),
           },
         ],
         allocations: [
-          // Proj1 - Andreea & Mihai
           {
             id: "a1",
             projectId: "proj1",
@@ -1660,35 +1584,6 @@
             notes: "Arc intrare ceremonial",
           },
           {
-            id: "a3",
-            projectId: "proj1",
-            productId: "p9",
-            quantity: 20,
-            notes: "Vaze pentru masă",
-          },
-          {
-            id: "a4",
-            projectId: "proj1",
-            productId: "p10",
-            quantity: 40,
-            notes: "Lumânări masă",
-          },
-          {
-            id: "a5",
-            projectId: "proj1",
-            productId: "p6",
-            quantity: 4,
-            notes: "Piloni intrare",
-          },
-          {
-            id: "a6",
-            projectId: "proj1",
-            productId: "p13",
-            quantity: 50,
-            notes: "Panglici decorative",
-          },
-          // Proj2 - Ioana & George
-          {
             id: "a7",
             projectId: "proj2",
             productId: "p1",
@@ -1702,89 +1597,6 @@
             quantity: 10,
             notes: "Sfeșnice masă",
           },
-          {
-            id: "a9",
-            projectId: "proj2",
-            productId: "p10",
-            quantity: 60,
-            notes: "Lumânări masă",
-          },
-          {
-            id: "a10",
-            projectId: "proj2",
-            productId: "p16",
-            quantity: 20,
-            notes: "Fețe masă",
-          },
-          {
-            id: "a11",
-            projectId: "proj2",
-            productId: "p5",
-            quantity: 30,
-            notes: "Verdeată decorativă",
-          },
-          // Proj3 - Diana & Alexandru
-          {
-            id: "a12",
-            projectId: "proj3",
-            productId: "p4",
-            quantity: 20,
-            notes: "Hortensii boho",
-          },
-          {
-            id: "a13",
-            projectId: "proj3",
-            productId: "p7",
-            quantity: 6,
-            notes: "Piloni aurii",
-          },
-          {
-            id: "a14",
-            projectId: "proj3",
-            productId: "p19",
-            quantity: 8,
-            notes: "Felinare podea",
-          },
-          {
-            id: "a15",
-            projectId: "proj3",
-            productId: "p14",
-            quantity: 80,
-            notes: "Baloane",
-          },
-          {
-            id: "a16",
-            projectId: "proj3",
-            productId: "p5",
-            quantity: 40,
-            notes: "Eucalipt decorativ",
-          },
-        ],
-        history: [
-          {
-            id: "h1",
-            type: "project_created",
-            entityId: "proj1",
-            userId: "u1",
-            message: "Proiect creat: Andreea & Mihai Constantinescu",
-            timestamp: new Date(Date.now() - 5 * 24 * 3600000).toISOString(),
-          },
-          {
-            id: "h2",
-            type: "allocation_added",
-            entityId: "proj1",
-            userId: "u1",
-            message: "Alocat 30 Bujori albi pentru Andreea & Mihai",
-            timestamp: new Date(Date.now() - 4 * 24 * 3600000).toISOString(),
-          },
-          {
-            id: "h3",
-            type: "project_created",
-            entityId: "proj5",
-            userId: "u1",
-            message: "Proiect finalizat: Simona & Florin Dumitrescu",
-            timestamp: new Date(Date.now() - 14 * 24 * 3600000).toISOString(),
-          },
         ],
         customEvents: [
           {
@@ -1792,57 +1604,178 @@
             date: new Date().toISOString().split("T")[0],
             title: "Livrare flori furnizor",
             type: "reminder",
-            notes: "Furnizor Florescu SRL - confirmă comanda",
+            notes: "Furnizor Florescu SRL",
             color: "#185FA5",
           },
         ],
       };
 
-      function normalizeDB(db) {
-        const next = { ...db };
-        if (!next.customEvents) next.customEvents = SEED_DATA.customEvents;
-        next.products = (next.products || []).map((p) => ({
-          image: null,
-          ...p,
+      // ── Seed Supabase with initial data ───────────────────────────────
+      async function seedSupabase() {
+        const toProducts = SEED_DATA.products.map((p) => ({
+          id: p.id,
+          name: p.name,
+          category: p.category,
+          unit: p.unit,
+          total_stock: p.totalStock,
+          min_stock: p.minStock,
+          description: p.description,
+          image: p.image,
         }));
-        next.allocations = (next.allocations || []).map((a) => ({
-          prepared: false,
-          preparedAt: null,
-          preparedBy: null,
-          ...a,
+        const toProjects = SEED_DATA.projects.map((p) => ({
+          id: p.id,
+          client_name: p.clientName,
+          venue: p.venue,
+          event_date: p.eventDate,
+          status: p.status,
+          workers: p.workers,
+          notes: p.notes,
+          prep_days: p.prepDays,
+          guest_count: p.guestCount,
         }));
-        return next;
+        const toAllocs = SEED_DATA.allocations.map((a) => ({
+          id: a.id,
+          project_id: a.projectId,
+          product_id: a.productId,
+          quantity: a.quantity,
+          notes: a.notes,
+        }));
+        const toCustom = SEED_DATA.customEvents.map((e) => ({
+          id: e.id,
+          date: e.date,
+          title: e.title,
+          type: e.type,
+          notes: e.notes,
+          color: e.color,
+        }));
+        await Promise.all([
+          SB.upsert("fn_users", SEED_DATA.users),
+          SB.upsert("fn_products", toProducts),
+          SB.upsert("fn_projects", toProjects),
+          SB.upsert("fn_allocations", toAllocs),
+          SB.upsert("fn_custom_events", toCustom),
+        ]);
       }
 
-      function getDB() {
-        try {
-          const raw = localStorage.getItem(DB_KEY);
-          if (!raw) {
-            const freshDb = normalizeDB(SEED_DATA);
-            localStorage.setItem(DB_KEY, JSON.stringify(freshDb));
-            return freshDb;
-          }
-          return normalizeDB(JSON.parse(raw));
-        } catch {
-          return normalizeDB(SEED_DATA);
-        }
-      }
-
-      function saveDB(db) {
-        localStorage.setItem(DB_KEY, JSON.stringify(db));
-      }
-
+      // ── useDB hook ─────────────────────────────────────────────────────
       function useDB() {
-        const [db, setDb] = useState(() => getDB());
-        const update = useCallback((fn) => {
-          setDb((prev) => {
-            const next = fn({ ...prev });
-            saveDB(next);
-            return next;
-          });
+        const [db, setDb] = useState(null);
+        const [loading, setLoading] = useState(true);
+        const [dbError, setDbError] = useState(null);
+
+        async function fetchDB() {
+          try {
+            const data = await loadFromSupabase();
+            setDb(data);
+            setDbError(null);
+          } catch (e) {
+            setDbError(e.message);
+          } finally {
+            setLoading(false);
+          }
+        }
+
+        useEffect(() => {
+          fetchDB();
         }, []);
-        return [db, update];
+
+        // Poll every 10s for real-time-like sync
+        useEffect(() => {
+          const t = setInterval(fetchDB, 10000);
+          return () => clearInterval(t);
+        }, []);
+
+        // update(fn) — fn receives current db, returns modified db
+        // Operations are done directly on Supabase tables
+        const update = useCallback(async (fn) => {
+          const latest = await loadFromSupabase();
+          const next = fn({ ...latest });
+          setDb(next); // optimistic update
+          await fetchDB(); // re-sync after a tick
+          return next;
+        }, []);
+
+        return [db, update, loading, dbError, fetchDB];
       }
+
+      // ── Direct Supabase write helpers (used by pages) ─────────────────
+      const DB = {
+        // Users
+        async saveUser(u) {
+          await SB.upsert("fn_users", {
+            id: u.id,
+            name: u.name,
+            email: u.email,
+            password: u.password,
+            role: u.role,
+            avatar: u.avatar,
+          });
+        },
+        // Products
+        async saveProduct(p) {
+          await SB.upsert("fn_products", {
+            id: p.id,
+            name: p.name,
+            category: p.category,
+            unit: p.unit,
+            total_stock: p.totalStock,
+            min_stock: p.minStock,
+            description: p.description || "",
+            image: p.image || null,
+          });
+        },
+        async deleteProduct(id) {
+          await SB.del("fn_products", id);
+        },
+        // Projects
+        async saveProject(p) {
+          await SB.upsert("fn_projects", {
+            id: p.id,
+            client_name: p.clientName,
+            venue: p.venue,
+            event_date: p.eventDate,
+            status: p.status,
+            workers: p.workers || [],
+            notes: p.notes || "",
+            prep_days: p.prepDays || 1,
+            guest_count: p.guestCount || 0,
+          });
+        },
+        async deleteProject(id) {
+          await SB.del("fn_projects", id);
+          await SB.delWhere("fn_allocations", "project_id", id);
+        },
+        // Allocations
+        async saveAllocation(a) {
+          await SB.upsert("fn_allocations", {
+            id: a.id,
+            project_id: a.projectId,
+            product_id: a.productId,
+            quantity: a.quantity,
+            notes: a.notes || "",
+          });
+        },
+        async deleteAllocation(id) {
+          await SB.del("fn_allocations", id);
+        },
+        async deleteProjectAllocations(projectId) {
+          await SB.delWhere("fn_allocations", "project_id", projectId);
+        },
+        // Custom events
+        async saveCustomEvent(e) {
+          await SB.upsert("fn_custom_events", {
+            id: e.id,
+            date: e.date,
+            title: e.title,
+            type: e.type,
+            notes: e.notes || "",
+            color: e.color || "#185FA5",
+          });
+        },
+        async deleteCustomEvent(id) {
+          await SB.del("fn_custom_events", id);
+        },
+      };
 
       function genId() {
         return "_" + Math.random().toString(36).substr(2, 9);
@@ -1863,6 +1796,38 @@
         done: { label: "Finalizat", className: "status-done" },
         canceled: { label: "Anulat", className: "status-canceled" },
       };
+
+      const PROJECT_EVENT_TYPES = {
+        nunta: { label: "NuntДѓ", icon: "рџ’Ќ", color: "#C8705A" },
+        zi_nastere: {
+          label: "Zi de naИ™tere",
+          icon: "рџЋ‚",
+          color: "#C9A96E",
+        },
+        cumatrie: { label: "CumДѓtrie", icon: "рџ‘¶", color: "#7A9E7E" },
+      };
+
+      function stripProjectTypeTag(notes) {
+        return (notes || "")
+          .replace(/\s*\[tip-proiect:[^\]]+\]\s*/gi, " ")
+          .trim();
+      }
+
+      function getProjectEventType(project) {
+        const tagged = (project?.notes || "").match(
+          /\[tip-proiect:([^\]]+)\]/i,
+        );
+        const key = tagged ? tagged[1].trim() : "nunta";
+        return PROJECT_EVENT_TYPES[key] ? key : "nunta";
+      }
+
+      function applyProjectTypeTag(notes, typeKey) {
+        const cleanNotes = stripProjectTypeTag(notes);
+        if (!typeKey) return cleanNotes;
+        return cleanNotes
+          ? `${cleanNotes} [tip-proiect:${typeKey}]`
+          : `[tip-proiect:${typeKey}]`;
+      }
 
       function formatDate(d) {
         if (!d) return "—";
@@ -1951,14 +1916,14 @@
       }
 
       // ======================== LOGIN PAGE ========================
-      function LoginPage({ onLogin }) {
+      function LoginPage({ onLogin, db }) {
         const [email, setEmail] = useState("admin@florinunta.ro");
         const [password, setPassword] = useState("admin123");
         const [error, setError] = useState("");
-        const db = getDB();
 
         function handleLogin(e) {
           e.preventDefault();
+          if (!db) return;
           const user = db.users.find(
             (u) => u.email === email && u.password === password,
           );
@@ -2038,8 +2003,10 @@
         );
       }
 
-      function getNavItems(isAdmin) {
-        return [
+      // ======================== SIDEBAR ========================
+      function Sidebar({ user, page, onPage, onLogout }) {
+        const isAdmin = user.role === "admin";
+        const navItems = [
           { key: "dashboard", icon: "📊", label: "Dashboard" },
           { key: "projects", icon: "💍", label: "Proiecte" },
           { key: "calendar", icon: "📅", label: "Calendar" },
@@ -2056,12 +2023,6 @@
             : []),
           { key: "mywork", icon: "✅", label: "Sarcinile Mele" },
         ];
-      }
-
-      // ======================== SIDEBAR ========================
-      function Sidebar({ user, page, onPage, onLogout }) {
-        const isAdmin = user.role === "admin";
-        const navItems = getNavItems(isAdmin);
 
         return (
           <aside className="sidebar">
@@ -2082,6 +2043,32 @@
               ))}
             </div>
             <div className="sidebar-user">
+              <div style={{ padding: "6px 12px", marginBottom: 4 }}>
+                <div
+                  style={{
+                    display: "flex",
+                    alignItems: "center",
+                    gap: 6,
+                    fontSize: 11,
+                    color: "var(--success)",
+                    background: "var(--success-light)",
+                    borderRadius: "var(--r-sm)",
+                    padding: "5px 10px",
+                    border: "1px solid rgba(29,158,117,0.2)",
+                  }}
+                >
+                  <div
+                    style={{
+                      width: 7,
+                      height: 7,
+                      borderRadius: "50%",
+                      background: "var(--success)",
+                      flexShrink: 0,
+                    }}
+                  ></div>
+                  Supabase • sincronizat în timp real
+                </div>
+              </div>
               <div className="user-card">
                 <div className="user-avatar">{user.avatar}</div>
                 <div style={{ flex: 1, minWidth: 0 }}>
@@ -2109,129 +2096,6 @@
               </div>
             </div>
           </aside>
-        );
-      }
-
-      function MobileNav({
-        user,
-        page,
-        onPage,
-        onLogout,
-        menuOpen,
-        setMenuOpen,
-      }) {
-        const isAdmin = user.role === "admin";
-        const navItems = getNavItems(isAdmin);
-        const currentItem =
-          navItems.find((item) => item.key === page) ||
-          navItems.find((item) => item.key === "mywork") ||
-          navItems[0];
-        const primaryItems = isAdmin
-          ? ["dashboard", "projects", "inventory", "calendar"]
-          : ["mywork", "projects", "calendar", "flori"];
-        const bottomItems = primaryItems
-          .map((key) => navItems.find((item) => item.key === key))
-          .filter(Boolean);
-
-        function handlePage(nextPage) {
-          setMenuOpen(false);
-          onPage(nextPage);
-        }
-
-        return (
-          <>
-            <div className="mobile-topbar">
-              <div style={{ minWidth: 0 }}>
-                <div className="mobile-brand">FloriNuntă</div>
-                <div className="mobile-topbar-sub">
-                  {user.role === "admin" ? "Administrator" : "Lucrător"}
-                </div>
-              </div>
-              <div className="mobile-topbar-title">
-                <div className="mobile-topbar-page">
-                  {currentItem?.icon} {currentItem?.label}
-                </div>
-              </div>
-              <button
-                className="btn btn-secondary btn-sm"
-                onClick={() => setMenuOpen(true)}
-              >
-                Meniu
-              </button>
-            </div>
-
-            {menuOpen && (
-              <div
-                className="mobile-menu-overlay"
-                onClick={() => setMenuOpen(false)}
-              >
-                <div
-                  className="mobile-menu-sheet"
-                  onClick={(e) => e.stopPropagation()}
-                >
-                  <div className="mobile-menu-header">
-                    <div className="mobile-brand">Navigare</div>
-                    <button
-                      className="btn-icon"
-                      onClick={() => setMenuOpen(false)}
-                    >
-                      ✕
-                    </button>
-                  </div>
-                  <div className="mobile-menu-user">
-                    <div className="user-avatar">{user.avatar}</div>
-                    <div style={{ minWidth: 0, flex: 1 }}>
-                      <div className="user-name">{user.name}</div>
-                      <div className="user-role">
-                        {user.role === "admin" ? "Administrator" : "Lucrător"}
-                      </div>
-                    </div>
-                  </div>
-                  <div className="mobile-nav-list">
-                    {navItems.map((item) => (
-                      <button
-                        key={item.key}
-                        className={`nav-item ${page === item.key ? "active" : ""}`}
-                        onClick={() => handlePage(item.key)}
-                      >
-                        <span className="nav-icon">{item.icon}</span>
-                        <span>{item.label}</span>
-                      </button>
-                    ))}
-                  </div>
-                  <div style={{ marginTop: 16 }}>
-                    <button
-                      className="btn btn-secondary"
-                      style={{ width: "100%", justifyContent: "center" }}
-                      onClick={onLogout}
-                    >
-                      Deconectare
-                    </button>
-                  </div>
-                </div>
-              </div>
-            )}
-
-            <div className="mobile-bottom-nav">
-              {bottomItems.map((item) => (
-                <button
-                  key={item.key}
-                  className={`mobile-bottom-item ${page === item.key ? "active" : ""}`}
-                  onClick={() => handlePage(item.key)}
-                >
-                  <span className="mobile-bottom-icon">{item.icon}</span>
-                  <span>{item.label}</span>
-                </button>
-              ))}
-              <button
-                className="mobile-bottom-item"
-                onClick={() => setMenuOpen(true)}
-              >
-                <span className="mobile-bottom-icon">☰</span>
-                <span>Meniu</span>
-              </button>
-            </div>
-          </>
         );
       }
 
@@ -2604,6 +2468,99 @@
         );
       }
 
+      const FLOWER_COLOR_OPTIONS = [
+        { key: "all", label: "Toate" },
+        { key: "albe", label: "Albe" },
+        { key: "roz", label: "Roz" },
+        { key: "bordo", label: "Bordo" },
+        { key: "fucsea", label: "Fucsea" },
+        { key: "galben", label: "Galben" },
+        { key: "portocaliu", label: "Portocaliu" },
+        { key: "argintii", label: "Argintii" },
+        { key: "aurii", label: "Aurii" },
+        { key: "mov", label: "Mov" },
+        { key: "frunze", label: "Frunze" },
+      ];
+
+      const FLOWER_COLOR_MATCHERS = {
+        albe: ["alb", "alba", "albe", "albi", "white", "ivory", "crem"],
+        roz: ["roz", "pink"],
+        bordo: ["bordo", "burgundy", "visiniu", "grena"],
+        fucsea: ["fucsea", "fucsia", "fuchsia", "cyclam"],
+        galben: ["galben", "galbena", "galbene", "galbeni", "yellow"],
+        portocaliu: [
+          "portocaliu",
+          "portocalie",
+          "portocalii",
+          "orange",
+          "coral",
+          "piersica",
+        ],
+        argintii: ["argint", "argintiu", "argintie", "silver", "gri"],
+        aurii: ["aur", "auriu", "aurie", "gold", "golden"],
+        mov: [
+          "mov",
+          "movuliu",
+          "movalie",
+          "purple",
+          "violet",
+          "lila",
+          "liliac",
+          "lavanda",
+        ],
+        frunze: [
+          "frunze",
+          "frunza",
+          "verdeata",
+          "eucalipt",
+          "greenery",
+          "verde",
+        ],
+      };
+
+      function normalizeText(value) {
+        return (value || "")
+          .toLowerCase()
+          .normalize("NFD")
+          .replace(/[\u0300-\u036f]/g, "");
+      }
+
+      function stripFlowerColorTag(description) {
+        return (description || "")
+          .replace(/\s*\[culoare:[^\]]+\]\s*/gi, " ")
+          .trim();
+      }
+
+      function detectFlowerColor(product) {
+        const tagged = (product.description || "").match(
+          /\[culoare:([^\]]+)\]/i,
+        );
+        if (tagged) {
+          const taggedColor = normalizeText(tagged[1]);
+          const known = FLOWER_COLOR_OPTIONS.find(
+            (option) =>
+              option.key !== "all" && normalizeText(option.key) === taggedColor,
+          );
+          if (known) return known.key;
+        }
+        const haystack = normalizeText(
+          `${product.name || ""} ${stripFlowerColorTag(product.description || "")}`,
+        );
+        return (
+          Object.entries(FLOWER_COLOR_MATCHERS).find(([, terms]) =>
+            terms.some((term) => haystack.includes(normalizeText(term))),
+          )?.[0] || "all"
+        );
+      }
+
+      function applyFlowerColorTag(description, colorKey) {
+        const cleanDescription = stripFlowerColorTag(description);
+        if (!colorKey || colorKey === "all") return cleanDescription;
+        return cleanDescription
+          ? `${cleanDescription} [culoare:${colorKey}]`
+          : `[culoare:${colorKey}]`;
+      }
+
       // ======================== PRODUCT MODAL ========================
       function ProductModal({ open, onClose, product, category, onSave }) {
         const [form, setForm] = useState({
@@ -2614,6 +2571,7 @@
           minStock: 5,
           description: "",
           image: null,
+          flowerColor: "all",
         });
         const [imgMode, setImgMode] = useState("url"); // 'url' or 'upload'
         const [urlInput, setUrlInput] = useState("");
@@ -2627,8 +2585,12 @@
               unit: product.unit,
               totalStock: product.totalStock,
               minStock: product.minStock || 5,
-              description: product.description || "",
+              description: stripFlowerColorTag(product.description || ""),
               image: product.image || null,
+              flowerColor:
+                product.category === "flori"
+                  ? detectFlowerColor(product)
+                  : "all",
             });
             setUrlInput(
               product.image && !product.image.startsWith("data:")
@@ -2644,6 +2606,7 @@
               minStock: 5,
               description: "",
               image: null,
+              flowerColor: "all",
             });
             setUrlInput("");
           }
@@ -2666,6 +2629,10 @@
             ...form,
             totalStock: Number(form.totalStock),
             minStock: Number(form.minStock),
+            description:
+              form.category === "flori"
+                ? applyFlowerColorTag(form.description, form.flowerColor)
+                : form.description,
             image: imageToSave,
           });
         }
@@ -2758,6 +2725,23 @@
                 placeholder="Detalii produs..."
               />
             </div>
+            {form.category === "flori" && (
+              <div className="form-group">
+                <label>Culoare flori</label>
+                <select
+                  value={form.flowerColor}
+                  onChange={(e) =>
+                    setForm({ ...form, flowerColor: e.target.value })
+                  }
+                >
+                  {FLOWER_COLOR_OPTIONS.map((option) => (
+                    <option key={option.key} value={option.key}>
+                      {option.label}
+                    </option>
+                  ))}
+                </select>
+              </div>
+            )}
 
             {/* Image section */}
             <div className="form-group">
@@ -2850,9 +2834,10 @@
       }
 
       // ======================== CATEGORY PAGE ========================
-      function CategoryPage({ db, update, user, toast, category }) {
+      function CategoryPage({ db, update, fetchDB, user, toast, category }) {
         const cat = CATEGORIES[category];
         const [search, setSearch] = useState("");
+        const [flowerColor, setFlowerColor] = useState("all");
         const [showModal, setShowModal] = useState(false);
         const [editProduct, setEditProduct] = useState(null);
         const [deleteId, setDeleteId] = useState(null);
@@ -2869,40 +2854,37 @@
         const products = db.products.filter(
           (p) =>
             p.category === category &&
+            (category !== "flori" ||
+              flowerColor === "all" ||
+              detectFlowerColor(p) === flowerColor) &&
             (!search || p.name.toLowerCase().includes(search.toLowerCase())),
         );
 
         function handleSave(form) {
-          update((db) => {
-            if (editProduct) {
-              db.products = db.products.map((p) =>
-                p.id === editProduct.id ? { ...p, ...form } : p,
+          const product = editProduct
+            ? { ...editProduct, ...form }
+            : { ...form, id: genId() };
+          DB.saveProduct(product)
+            .then(() => {
+              fetchDB();
+              toast.add(
+                editProduct
+                  ? `Produs actualizat: ${form.name}`
+                  : `Produs adăugat: ${form.name}`,
               );
-              toast.add(`Produs actualizat: ${form.name}`);
-            } else {
-              db.products = [...db.products, { ...form, id: genId() }];
-              toast.add(`Produs adăugat: ${form.name}`);
-            }
-            return db;
-          });
+            })
+            .catch((e) => toast.add("Eroare: " + e.message, "error"));
           setShowModal(false);
           setEditProduct(null);
         }
 
         function handleDelete(id) {
-          update((db) => {
-            const inUse = db.allocations.some((a) => a.productId === id);
-            if (inUse) {
-              toast.add(
-                "Nu poți șterge un produs alocat proiectelor active!",
-                "error",
-              );
-              return db;
-            }
-            db.products = db.products.filter((p) => p.id !== id);
-            toast.add("Produs șters", "warning");
-            return db;
-          });
+          DB.deleteProduct(id)
+            .then(() => {
+              fetchDB();
+              toast.add("Produs șters", "warning");
+            })
+            .catch((e) => toast.add("Eroare: " + e.message, "error"));
           setDeleteId(null);
         }
 
@@ -2938,6 +2920,23 @@
                 onChange={(e) => setSearch(e.target.value)}
               />
             </div>
+
+            {category === "flori" && (
+              <div
+                className="tabs"
+                style={{ marginBottom: 16, flexWrap: "wrap" }}
+              >
+                {FLOWER_COLOR_OPTIONS.map((option) => (
+                  <button
+                    key={option.key}
+                    className={`tab ${flowerColor === option.key ? "active" : ""}`}
+                    onClick={() => setFlowerColor(option.key)}
+                  >
+                    {option.label}
+                  </button>
+                ))}
+              </div>
+            )}
 
             {products.length === 0 ? (
               <div className="empty-state">
@@ -3226,8 +3225,7 @@
         );
       }
 
-      // ======================== INVENTORY PAGE ========================
-      function InventoryPage({ db, update, user, toast }) {
+      function InventoryPage({ db, update, fetchDB, user, toast }) {
         const [tab, setTab] = useState("all");
         const [search, setSearch] = useState("");
 
@@ -3247,15 +3245,15 @@
         );
 
         function updateStock(id, delta) {
-          update((db) => {
-            db.products = db.products.map((p) =>
-              p.id === id
-                ? { ...p, totalStock: Math.max(0, p.totalStock + delta) }
-                : p,
-            );
-            return db;
+          const p = db.products.find((pr) => pr.id === id);
+          if (!p) return;
+          DB.saveProduct({
+            ...p,
+            totalStock: Math.max(0, p.totalStock + delta),
+          }).then(() => {
+            fetchDB();
+            toast.add("Stoc actualizat");
           });
-          toast.add(`Stoc actualizat`);
         }
 
         return (
@@ -3428,6 +3426,7 @@
           clientName: "",
           venue: "",
           eventDate: today,
+          eventType: "nunta",
           status: "prep",
           workers: [],
           notes: "",
@@ -3441,9 +3440,10 @@
               clientName: project.clientName,
               venue: project.venue,
               eventDate: project.eventDate,
+              eventType: getProjectEventType(project),
               status: project.status,
               workers: project.workers || [],
-              notes: project.notes || "",
+              notes: stripProjectTypeTag(project.notes || ""),
               prepDays: project.prepDays || 1,
               guestCount: project.guestCount || 100,
             });
@@ -3452,6 +3452,7 @@
               clientName: "",
               venue: "",
               eventDate: today,
+              eventType: "nunta",
               status: "prep",
               workers: [],
               notes: "",
@@ -3533,6 +3534,21 @@
                 </select>
               </div>
             </div>
+            <div className="form-group">
+              <label>Tip Eveniment</label>
+              <select
+                value={form.eventType}
+                onChange={(e) =>
+                  setForm({ ...form, eventType: e.target.value })
+                }
+              >
+                {Object.entries(PROJECT_EVENT_TYPES).map(([k, v]) => (
+                  <option key={k} value={k}>
+                    {v.icon} {v.label}
+                  </option>
+                ))}
+              </select>
+            </div>
             <div className="form-row">
               <div className="form-group">
                 <label>Nr. Invitați</label>
@@ -3593,10 +3609,9 @@
       }
 
       // ======================== ALLOCATION MODAL ========================
-      function AllocationModal({ open, onClose, project, db, update, toast }) {
+      function AllocationModal({ open, onClose, project, db, fetchDB, toast }) {
         const today = new Date().toISOString().split("T")[0];
 
-        // Compute available per product (considering other active projects on same date, excluding current)
         const otherAllocations = db.allocations.filter((a) => {
           if (a.projectId === project?.id) return false;
           const p = db.projects.find((pr) => pr.id === a.projectId);
@@ -3660,7 +3675,7 @@
           );
         }
 
-        function handleSave() {
+        async function handleSave() {
           let conflict = false;
           db.products
             .filter((p) => quantities[p.id] > 0)
@@ -3676,36 +3691,25 @@
             });
           if (conflict) return;
 
-          update((db) => {
-            db.allocations = db.allocations.filter(
-              (a) => a.projectId !== project.id,
-            );
-            db.products.forEach((p) => {
-              if (quantities[p.id] > 0) {
-                db.allocations.push({
-                  id: genId(),
-                  projectId: project.id,
-                  productId: p.id,
-                  quantity: quantities[p.id],
-                  notes: notes[p.id] || "",
-                });
-              }
-            });
-            db.history = [
-              {
+          try {
+            // Delete existing allocations for this project, then re-insert
+            await DB.deleteProjectAllocations(project.id);
+            const newAllocs = db.products
+              .filter((p) => quantities[p.id] > 0)
+              .map((p) => ({
                 id: genId(),
-                type: "allocation_updated",
-                entityId: project.id,
-                userId: "system",
-                message: `Alocări actualizate pentru ${project.clientName}`,
-                timestamp: new Date().toISOString(),
-              },
-              ...db.history.slice(0, 49),
-            ];
-            return db;
-          });
-          toast.add("Alocări salvate cu succes! ✓");
-          onClose();
+                projectId: project.id,
+                productId: p.id,
+                quantity: quantities[p.id],
+                notes: notes[p.id] || "",
+              }));
+            for (const a of newAllocs) await DB.saveAllocation(a);
+            await fetchDB();
+            toast.add("Alocări salvate cu succes! ✓");
+            onClose();
+          } catch (e) {
+            toast.add("Eroare la salvare: " + e.message, "error");
+          }
         }
 
         if (!project) return null;
@@ -3824,7 +3828,7 @@
       }
 
       // ======================== PROJECTS PAGE ========================
-      function ProjectsPage({ db, update, user, toast }) {
+      function ProjectsPage({ db, update, fetchDB, user, toast }) {
         const [showAdd, setShowAdd] = useState(false);
         const [editProj, setEditProj] = useState(null);
         const [allocProj, setAllocProj] = useState(null);
@@ -3852,56 +3856,42 @@
             toast.add("Completează câmpurile obligatorii!", "error");
             return;
           }
-          update((db) => {
-            if (editProj) {
-              db.projects = db.projects.map((p) =>
-                p.id === editProj.id ? { ...p, ...form } : p,
+          const normalizedForm = {
+            ...form,
+            notes: applyProjectTypeTag(form.notes, form.eventType),
+          };
+          const project = editProj
+            ? { ...editProj, ...normalizedForm }
+            : { ...normalizedForm, id: genId() };
+          DB.saveProject(project)
+            .then(() => {
+              fetchDB();
+              toast.add(
+                editProj ? "Proiect actualizat!" : "Proiect creat cu succes!",
               );
-              toast.add("Proiect actualizat!");
-            } else {
-              const np = {
-                ...form,
-                id: genId(),
-                createdAt: new Date().toISOString(),
-              };
-              db.projects = [...db.projects, np];
-              db.history = [
-                {
-                  id: genId(),
-                  type: "project_created",
-                  entityId: np.id,
-                  userId: user.id,
-                  message: `Proiect creat: ${form.clientName}`,
-                  timestamp: new Date().toISOString(),
-                },
-                ...db.history.slice(0, 49),
-              ];
-              toast.add("Proiect creat cu succes!");
-            }
-            return db;
-          });
+            })
+            .catch((e) => toast.add("Eroare: " + e.message, "error"));
           setShowAdd(false);
           setEditProj(null);
         }
 
         function handleDelete(id) {
-          update((db) => {
-            db.projects = db.projects.filter((p) => p.id !== id);
-            db.allocations = db.allocations.filter((a) => a.projectId !== id);
-            toast.add("Proiect șters", "warning");
-            return db;
-          });
+          DB.deleteProject(id)
+            .then(() => {
+              fetchDB();
+              toast.add("Proiect șters", "warning");
+            })
+            .catch((e) => toast.add("Eroare: " + e.message, "error"));
           setDeleteId(null);
         }
 
         function markDone(id) {
-          update((db) => {
-            db.projects = db.projects.map((p) =>
-              p.id === id ? { ...p, status: "done" } : p,
-            );
-            return db;
+          const proj = db.projects.find((p) => p.id === id);
+          if (!proj) return;
+          DB.saveProject({ ...proj, status: "done" }).then(() => {
+            fetchDB();
+            toast.add("Proiect marcat ca finalizat! 🎉");
           });
-          toast.add("Proiect marcat ca finalizat! 🎉");
         }
 
         function exportProject(proj) {
@@ -3997,6 +3987,8 @@
                 style={{ display: "flex", flexDirection: "column", gap: 12 }}
               >
                 {filtered.map((proj) => {
+                  const projectTypeKey = getProjectEventType(proj);
+                  const projectType = PROJECT_EVENT_TYPES[projectTypeKey];
                   const projAllocs = db.allocations.filter(
                     (a) => a.projectId === proj.id,
                   );
@@ -4032,6 +4024,9 @@
                             >
                               {STATUS[proj.status]?.label}
                             </span>
+                            <span className="badge badge-gray">
+                              {projectType.icon} {projectType.label}
+                            </span>
                             {isToday && (
                               <span className="badge badge-rose">Astăzi</span>
                             )}
@@ -4062,7 +4057,7 @@
                                 fontStyle: "italic",
                               }}
                             >
-                              "{proj.notes}"
+                              "{stripProjectTypeTag(proj.notes)}"
                             </div>
                           )}
                           <div
@@ -4165,7 +4160,7 @@
               onClose={() => setAllocProj(null)}
               project={allocProj}
               db={db}
-              update={update}
+              fetchDB={fetchDB}
               toast={toast}
             />
 
@@ -4199,6 +4194,15 @@
                           >
                             {STATUS[viewProj.status]?.label}
                           </span>
+                          <div style={{ marginTop: 6 }}>
+                            <span className="badge badge-gray">
+                              {
+                                PROJECT_EVENT_TYPES[
+                                  getProjectEventType(viewProj)
+                                ]?.label
+                              }
+                            </span>
+                          </div>
                         </div>
                         <div style={{ gridColumn: "1/-1" }}>
                           <label>Locație</label>
@@ -4229,7 +4233,7 @@
                               color: "var(--text-muted)",
                             }}
                           >
-                            {viewProj.notes}
+                            {stripProjectTypeTag(viewProj.notes)}
                           </div>
                         </div>
                       )}
@@ -4333,7 +4337,7 @@
       }
 
       // ======================== CALENDAR ========================
-      function CalendarPage({ db, update, user, toast, onPage }) {
+      function CalendarPage({ db, update, fetchDB, user, toast, onPage }) {
         const now = new Date();
         const [year, setYear] = useState(now.getFullYear());
         const [month, setMonth] = useState(now.getMonth());
@@ -4343,7 +4347,10 @@
         const [eventForm, setEventForm] = useState({
           title: "",
           type: "reminder",
+          venue: "",
           notes: "",
+          guestCount: 100,
+          prepDays: 1,
           color: "#185FA5",
         });
 
@@ -4369,12 +4376,16 @@
         const DAYS = ["Lu", "Ma", "Mi", "Jo", "Vi", "Sa", "Du"];
 
         const EVENT_TYPES = {
-          reminder: { label: "Reminder", icon: "🔔", color: "#185FA5" },
-          delivery: { label: "Livrare", icon: "🚚", color: "#7A9E7E" },
-          meeting: { label: "Întâlnire", icon: "🤝", color: "#C9A96E" },
-          maintenance: { label: "Mentenanță", icon: "🔧", color: "#BA7517" },
+          nunta: { label: "Nuntă", icon: "💌", color: "#C8705A" },
+          zi_nastere: { label: "Zi de naștere", icon: "🎂", color: "#C9A96E" },
+          cumatrie: { label: "Cumătrie", icon: "👶", color: "#7A9E7E" },
+
           other: { label: "Altele", icon: "📌", color: "#8A7A74" },
         };
+
+        function isProjectEventType(type) {
+          return ["nunta", "zi_nastere", "cumatrie"].includes(type);
+        }
 
         // Build event maps
         const weddingsByDay = {};
@@ -4417,7 +4428,10 @@
           setEventForm({
             title: "",
             type: "reminder",
+            venue: "",
             notes: "",
+            guestCount: 100,
+            prepDays: 1,
             color: "#185FA5",
           });
           setShowEventModal(true);
@@ -4425,51 +4439,94 @@
 
         function openEditEvent(ev) {
           setEditEvent(ev);
-          setEventForm({
-            title: ev.title,
-            type: ev.type,
-            notes: ev.notes || "",
-            color: ev.color || "#185FA5",
-          });
+          if (ev.eventKind === "project") {
+            const projectTypeKey = getProjectEventType(ev.project);
+            const typeInfo = PROJECT_EVENT_TYPES[projectTypeKey];
+            setEventForm({
+              title: ev.project.clientName,
+              type: projectTypeKey,
+              venue: ev.project.venue || "",
+              notes: stripProjectTypeTag(ev.project.notes || ""),
+              guestCount: ev.project.guestCount || 100,
+              prepDays: ev.project.prepDays || 1,
+              color: typeInfo.color,
+            });
+          } else {
+            setEventForm({
+              title: ev.title,
+              type: ev.type,
+              venue: "",
+              notes: ev.notes || "",
+              guestCount: 100,
+              prepDays: 1,
+              color: ev.color || "#185FA5",
+            });
+          }
           setShowEventModal(true);
         }
 
         function handleSaveEvent() {
           if (!eventForm.title.trim()) return;
+          if (
+            editEvent?.eventKind === "project" &&
+            !isProjectEventType(eventForm.type)
+          ) {
+            toast.add(
+              "Acest eveniment este deja proiect. Alege Nuntă, Zi de naștere sau Cumătrie.",
+              "error",
+            );
+            return;
+          }
+          if (isProjectEventType(eventForm.type) && !eventForm.venue.trim()) {
+            toast.add("Completează locația evenimentului!", "error");
+            return;
+          }
           const typeInfo = EVENT_TYPES[eventForm.type];
-          update((db) => {
-            if (!db.customEvents) db.customEvents = [];
-            if (editEvent) {
-              db.customEvents = db.customEvents.map((e) =>
-                e.id === editEvent.id
-                  ? { ...e, ...eventForm, color: typeInfo.color }
-                  : e,
+          const saveAction = isProjectEventType(eventForm.type)
+            ? DB.saveProject({
+                ...(editEvent?.eventKind === "project"
+                  ? editEvent.project
+                  : { id: genId(), status: "prep", workers: [] }),
+                clientName: eventForm.title.trim(),
+                venue: eventForm.venue.trim(),
+                eventDate: selDS,
+                guestCount: Number(eventForm.guestCount) || 0,
+                prepDays: Number(eventForm.prepDays) || 0,
+                notes: applyProjectTypeTag(eventForm.notes, eventForm.type),
+              })
+            : DB.saveCustomEvent(
+                editEvent && editEvent.eventKind !== "project"
+                  ? {
+                      ...editEvent,
+                      title: eventForm.title,
+                      type: eventForm.type,
+                      notes: eventForm.notes,
+                      color: typeInfo.color,
+                    }
+                  : {
+                      id: genId(),
+                      date: selDS,
+                      title: eventForm.title,
+                      type: eventForm.type,
+                      notes: eventForm.notes,
+                      color: typeInfo.color,
+                    },
               );
-              toast.add("Eveniment actualizat!");
-            } else {
-              db.customEvents = [
-                ...db.customEvents,
-                {
-                  id: genId(),
-                  date: selDS,
-                  ...eventForm,
-                  color: typeInfo.color,
-                },
-              ];
-              toast.add("Eveniment adăugat!");
-            }
-            return db;
-          });
+          saveAction
+            .then(() => {
+              fetchDB();
+              toast.add(
+                editEvent ? "Eveniment actualizat!" : "Eveniment adăugat!",
+              );
+            })
+            .catch((e) => toast.add("Eroare: " + e.message, "error"));
           setShowEventModal(false);
         }
 
         function handleDeleteEvent(id) {
-          update((db) => {
-            db.customEvents = (db.customEvents || []).filter(
-              (e) => e.id !== id,
-            );
+          DB.deleteCustomEvent(id).then(() => {
+            fetchDB();
             toast.add("Eveniment șters", "warning");
-            return db;
           });
         }
 
@@ -4727,6 +4784,8 @@
 
                 {/* Weddings */}
                 {selectedWeddings.map((proj) => {
+                  const projectTypeKey = getProjectEventType(proj);
+                  const projectType = PROJECT_EVENT_TYPES[projectTypeKey];
                   const allocs = db.allocations.filter(
                     (a) => a.projectId === proj.id,
                   );
@@ -4747,6 +4806,9 @@
                           className={`badge ${STATUS[proj.status]?.className}`}
                         >
                           {STATUS[proj.status]?.label}
+                        </span>
+                        <span className="badge badge-gray">
+                          {projectType.label}
                         </span>
                       </div>
                       <div
@@ -4781,6 +4843,27 @@
                             {w.avatar} {w.name.split(" ")[0]}
                           </span>
                         ))}
+                        {user.role === "admin" && (
+                          <button
+                            className="btn btn-sm btn-secondary"
+                            onClick={() =>
+                              openEditEvent({
+                                eventKind: "project",
+                                project: proj,
+                              })
+                            }
+                          >
+                            Editare
+                          </button>
+                        )}
+                        {user.role === "admin" && (
+                          <button
+                            className="btn btn-sm btn-gold"
+                            onClick={() => onPage("projects")}
+                          >
+                            Deschide proiecte
+                          </button>
+                        )}
                       </div>
                     </div>
                   );
@@ -4889,6 +4972,51 @@
                   ))}
                 </select>
               </div>
+              {isProjectEventType(eventForm.type) && (
+                <>
+                  <div className="form-group">
+                    <label>Locație *</label>
+                    <input
+                      value={eventForm.venue}
+                      onChange={(e) =>
+                        setEventForm({ ...eventForm, venue: e.target.value })
+                      }
+                      placeholder="ex: Sala Cristal, București"
+                    />
+                  </div>
+                  <div className="form-row">
+                    <div className="form-group">
+                      <label>Nr. invitați</label>
+                      <input
+                        type="number"
+                        min="0"
+                        value={eventForm.guestCount}
+                        onChange={(e) =>
+                          setEventForm({
+                            ...eventForm,
+                            guestCount: Number(e.target.value),
+                          })
+                        }
+                      />
+                    </div>
+                    <div className="form-group">
+                      <label>Zile pregătire</label>
+                      <input
+                        type="number"
+                        min="0"
+                        max="30"
+                        value={eventForm.prepDays}
+                        onChange={(e) =>
+                          setEventForm({
+                            ...eventForm,
+                            prepDays: Number(e.target.value),
+                          })
+                        }
+                      />
+                    </div>
+                  </div>
+                </>
+              )}
               <div className="form-group">
                 <label>Note / Detalii</label>
                 <textarea
@@ -4906,7 +5034,7 @@
       }
 
       // ======================== WORKERS PAGE ========================
-      function WorkersPage({ db, update, user, toast }) {
+      function WorkersPage({ db, update, fetchDB, user, toast }) {
         const [showModal, setShowModal] = useState(false);
         const [editWorker, setEditWorker] = useState(null);
         const [form, setForm] = useState({
@@ -4932,44 +5060,33 @@
 
         function handleSave() {
           if (!form.name || !form.email) return;
-          update((db) => {
-            if (editWorker) {
-              db.users = db.users.map((u) =>
-                u.id === editWorker.id
-                  ? {
-                      ...u,
-                      name: form.name,
-                      email: form.email,
-                      role: form.role,
-                      avatar: form.name
-                        .split(" ")
-                        .map((n) => n[0])
-                        .join("")
-                        .toUpperCase()
-                        .slice(0, 2),
-                    }
-                  : u,
-              );
-              toast.add("Lucrător actualizat!");
-            } else {
-              if (db.users.find((u) => u.email === form.email)) {
-                toast.add("Email deja utilizat!", "error");
-                return db;
+          if (!editWorker && db.users.find((u) => u.email === form.email)) {
+            toast.add("Email deja utilizat!", "error");
+            return;
+          }
+          const avatar = form.name
+            .split(" ")
+            .map((n) => n[0])
+            .join("")
+            .toUpperCase()
+            .slice(0, 2);
+          const userObj = editWorker
+            ? {
+                ...editWorker,
+                name: form.name,
+                email: form.email,
+                role: form.role,
+                avatar,
               }
-              db.users.push({
-                id: genId(),
-                ...form,
-                avatar: form.name
-                  .split(" ")
-                  .map((n) => n[0])
-                  .join("")
-                  .toUpperCase()
-                  .slice(0, 2),
-              });
-              toast.add("Lucrător adăugat!");
-            }
-            return db;
-          });
+            : { id: genId(), ...form, avatar };
+          DB.saveUser(userObj)
+            .then(() => {
+              fetchDB();
+              toast.add(
+                editWorker ? "Lucrător actualizat!" : "Lucrător adăugat!",
+              );
+            })
+            .catch((e) => toast.add("Eroare: " + e.message, "error"));
           setShowModal(false);
           setEditWorker(null);
         }
@@ -5181,7 +5298,7 @@
       }
 
       // ======================== MY WORK PAGE ========================
-      function MyWorkPage({ db, update, user, toast }) {
+      function MyWorkPage({ db, user, toast }) {
         const today = new Date().toISOString().split("T")[0];
         const myProjects = db.projects
           .filter(
@@ -5193,190 +5310,6 @@
           .sort((a, b) => a.eventDate.localeCompare(b.eventDate));
         const todayProjs = myProjects.filter((p) => p.eventDate === today);
         const upcoming = myProjects.filter((p) => p.eventDate > today);
-
-        function togglePrepared(allocation) {
-          const nextPrepared = !allocation.prepared;
-          update((currentDb) => {
-            currentDb.allocations = currentDb.allocations.map((a) =>
-              a.id === allocation.id
-                ? {
-                    ...a,
-                    prepared: nextPrepared,
-                    preparedAt: nextPrepared ? new Date().toISOString() : null,
-                    preparedBy: nextPrepared ? user.id : null,
-                  }
-                : a,
-            );
-            currentDb.history = [
-              {
-                id: genId(),
-                type: nextPrepared
-                  ? "allocation_prepared"
-                  : "allocation_unprepared",
-                entityId: allocation.projectId,
-                userId: user.id,
-                message: `${user.name} a ${nextPrepared ? "pregătit" : "de-bifat"} produsul`,
-                timestamp: new Date().toISOString(),
-              },
-              ...(currentDb.history || []).slice(0, 49),
-            ];
-            return currentDb;
-          });
-          toast.add(
-            nextPrepared
-              ? "Produs marcat ca pregătit."
-              : "Produs marcat ca nepregătit.",
-          );
-        }
-
-        function renderProjectChecklist(proj, accentClass, accentLabel) {
-          const allocs = db.allocations.filter((a) => a.projectId === proj.id);
-          const preparedCount = allocs.filter((a) => a.prepared).length;
-
-          return (
-            <div
-              key={proj.id}
-              className="card mb-3"
-              style={{ borderLeft: `4px solid ${accentClass}` }}
-            >
-              <div className="flex-between mb-2">
-                <h3 style={{ fontFamily: "Cormorant Garamond, serif" }}>
-                  {proj.clientName}
-                </h3>
-                <span
-                  className={`badge ${accentLabel === "Astăzi" ? "badge-rose" : "badge-gray"}`}
-                >
-                  {accentLabel}
-                </span>
-              </div>
-              <div style={{ fontSize: 13, marginBottom: 12 }}>
-                <div>
-                  <strong>Locație:</strong> 📍 {proj.venue}
-                </div>
-                <div>
-                  <strong>Data:</strong> {formatDate(proj.eventDate)}
-                </div>
-                <div>
-                  <strong>Invitați:</strong> {proj.guestCount}
-                </div>
-                {proj.notes && (
-                  <div
-                    style={{
-                      fontStyle: "italic",
-                      color: "var(--text-muted)",
-                      marginTop: 4,
-                    }}
-                  >
-                    "{proj.notes}"
-                  </div>
-                )}
-              </div>
-              <div className="section-divider">Lista Produse de Pregătit</div>
-              {allocs.length > 0 && (
-                <div
-                  style={{
-                    fontSize: 12,
-                    color: "var(--text-muted)",
-                    marginBottom: 10,
-                  }}
-                >
-                  Pregătite: <strong>{preparedCount}</strong> / {allocs.length}
-                </div>
-              )}
-              {allocs.length === 0 ? (
-                <div className="text-muted text-small">
-                  Niciun produs alocat
-                </div>
-              ) : (
-                allocs.map((a) => {
-                  const p = db.products.find((pr) => pr.id === a.productId);
-                  if (!p) return null;
-                  return (
-                    <div
-                      key={a.id}
-                      className="checklist-item"
-                      style={{
-                        opacity: a.prepared ? 0.72 : 1,
-                        background: a.prepared
-                          ? "rgba(122, 158, 126, 0.08)"
-                          : "transparent",
-                      }}
-                    >
-                      <div
-                        className={`check-circle ${a.prepared ? "checked" : ""}`}
-                        onClick={() => togglePrepared(a)}
-                        title={
-                          a.prepared
-                            ? "Apasă pentru a marca produsul ca nepregătit"
-                            : "Apasă pentru a marca produsul ca pregătit"
-                        }
-                        role="button"
-                        aria-label={
-                          a.prepared
-                            ? `Marchează ${p.name} ca nepregătit`
-                            : `Marchează ${p.name} ca pregătit`
-                        }
-                      >
-                        {a.prepared ? "✓" : ""}
-                      </div>
-                      <div style={{ flex: 1 }}>
-                        <span
-                          style={{
-                            fontWeight: 500,
-                            textDecoration: a.prepared
-                              ? "line-through"
-                              : "none",
-                          }}
-                        >
-                          {p.name}
-                        </span>
-                        <span
-                          style={{
-                            marginLeft: 8,
-                            color: "var(--rose)",
-                            fontWeight: 600,
-                          }}
-                        >
-                          {a.quantity} {p.unit}
-                        </span>
-                        {a.notes && (
-                          <span
-                            style={{
-                              fontSize: 11,
-                              color: "var(--text-muted)",
-                              marginLeft: 8,
-                            }}
-                          >
-                            ({a.notes})
-                          </span>
-                        )}
-                        {a.prepared && (
-                          <div
-                            style={{
-                              fontSize: 11,
-                              color: "var(--success)",
-                              marginTop: 4,
-                            }}
-                          >
-                            Pregătit de{" "}
-                            {db.users.find((u) => u.id === a.preparedBy)
-                              ?.name || "lucrător"}
-                          </div>
-                        )}
-                      </div>
-                      <span
-                        className="badge badge-gray"
-                        style={{ fontSize: 10 }}
-                      >
-                        {CATEGORIES[p.category]?.label}
-                      </span>
-                    </div>
-                  );
-                })
-              )}
-            </div>
-          );
-        }
 
         return (
           <div>
@@ -5402,9 +5335,97 @@
                 >
                   🌸 Astăzi
                 </h3>
-                {todayProjs.map((proj) =>
-                  renderProjectChecklist(proj, "var(--rose)", "Astăzi"),
-                )}
+                {todayProjs.map((proj) => {
+                  const allocs = db.allocations.filter(
+                    (a) => a.projectId === proj.id,
+                  );
+                  return (
+                    <div
+                      key={proj.id}
+                      className="card mb-3"
+                      style={{ borderLeft: "4px solid var(--rose)" }}
+                    >
+                      <div className="flex-between mb-2">
+                        <h3 style={{ fontFamily: "Cormorant Garamond, serif" }}>
+                          {proj.clientName}
+                        </h3>
+                        <span className="badge badge-rose">Astăzi</span>
+                      </div>
+                      <div style={{ fontSize: 13, marginBottom: 12 }}>
+                        <div>
+                          <strong>Locație:</strong> 📍 {proj.venue}
+                        </div>
+                        <div>
+                          <strong>Invitați:</strong> {proj.guestCount}
+                        </div>
+                        {proj.notes && (
+                          <div
+                            style={{
+                              fontStyle: "italic",
+                              color: "var(--text-muted)",
+                              marginTop: 4,
+                            }}
+                          >
+                            "{stripProjectTypeTag(proj.notes)}"
+                          </div>
+                        )}
+                      </div>
+                      <div className="section-divider">
+                        Lista Produse de Pregătit
+                      </div>
+                      {allocs.length === 0 ? (
+                        <div className="text-muted text-small">
+                          Niciun produs alocat
+                        </div>
+                      ) : (
+                        allocs.map((a) => {
+                          const p = db.products.find(
+                            (pr) => pr.id === a.productId,
+                          );
+                          if (!p) return null;
+                          return (
+                            <div key={a.id} className="checklist-item">
+                              <div className="check-circle">
+                                {/* clickable checkmark */}
+                              </div>
+                              <div style={{ flex: 1 }}>
+                                <span style={{ fontWeight: 500 }}>
+                                  {p.name}
+                                </span>
+                                <span
+                                  style={{
+                                    marginLeft: 8,
+                                    color: "var(--rose)",
+                                    fontWeight: 600,
+                                  }}
+                                >
+                                  {a.quantity} {p.unit}
+                                </span>
+                                {a.notes && (
+                                  <span
+                                    style={{
+                                      fontSize: 11,
+                                      color: "var(--text-muted)",
+                                      marginLeft: 8,
+                                    }}
+                                  >
+                                    ({a.notes})
+                                  </span>
+                                )}
+                              </div>
+                              <span
+                                className="badge badge-gray"
+                                style={{ fontSize: 10 }}
+                              >
+                                {CATEGORIES[p.category]?.label}
+                              </span>
+                            </div>
+                          );
+                        })
+                      )}
+                    </div>
+                  );
+                })}
               </>
             )}
 
@@ -5419,15 +5440,33 @@
                 >
                   📅 Upcoming
                 </h3>
-                {upcoming.map((proj) =>
-                  renderProjectChecklist(
-                    proj,
-                    "var(--gold)",
-                    `${Math.ceil(
-                      (new Date(proj.eventDate) - new Date()) / 86400000,
-                    )} zile`,
-                  ),
-                )}
+                {upcoming.map((proj) => (
+                  <div key={proj.id} className="card mb-2">
+                    <div className="flex-between">
+                      <div>
+                        <h4 style={{ fontFamily: "Cormorant Garamond, serif" }}>
+                          {proj.clientName}
+                        </h4>
+                        <div
+                          style={{ fontSize: 12, color: "var(--text-muted)" }}
+                        >
+                          {formatDate(proj.eventDate)} •{" "}
+                          {proj.venue.split(",")[0]}
+                        </div>
+                      </div>
+                      <div style={{ textAlign: "right" }}>
+                        <div
+                          style={{ fontSize: 12, color: "var(--text-muted)" }}
+                        >
+                          {Math.ceil(
+                            (new Date(proj.eventDate) - new Date()) / 86400000,
+                          )}{" "}
+                          zile
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                ))}
               </>
             )}
 
@@ -5444,39 +5483,450 @@
         );
       }
 
+      // ======================== SETUP SCREEN ========================
+      function SetupScreen() {
+        const [seeding, setSeeding] = useState(false);
+        const [done, setDone] = useState(false);
+        const [err, setErr] = useState("");
+
+        async function handleSeed() {
+          setSeeding(true);
+          setErr("");
+          try {
+            await seedSupabase();
+            setDone(true);
+            setTimeout(() => window.location.reload(), 1500);
+          } catch (e) {
+            setErr(e.message);
+          } finally {
+            setSeeding(false);
+          }
+        }
+
+        const sqlScript = `-- Rulează acest SQL în Supabase → SQL Editor
+-- apoi apasă "Populează date inițiale" de mai jos
+
+create table if not exists fn_users (
+  id text primary key, name text not null, email text unique not null,
+  password text not null, role text not null default 'worker', avatar text
+);
+create table if not exists fn_products (
+  id text primary key, name text not null, category text not null,
+  unit text not null default 'buc', total_stock int not null default 0,
+  min_stock int not null default 0, description text, image text
+);
+create table if not exists fn_projects (
+  id text primary key, client_name text not null, venue text,
+  event_date date not null, status text not null default 'prep',
+  workers text[] default '{}', notes text, prep_days int default 1,
+  guest_count int default 0, created_at timestamptz default now()
+);
+create table if not exists fn_allocations (
+  id text primary key, project_id text references fn_projects(id) on delete cascade,
+  product_id text references fn_products(id), quantity int not null, notes text
+);
+create table if not exists fn_custom_events (
+  id text primary key, date date not null, title text not null,
+  type text not null default 'reminder', notes text, color text
+);
+-- Dezactivează RLS pentru acces simplu (doar în proiecte private/interne!)
+alter table fn_users disable row level security;
+alter table fn_products disable row level security;
+alter table fn_projects disable row level security;
+alter table fn_allocations disable row level security;
+alter table fn_custom_events disable row level security;`;
+
+        return (
+          <div
+            style={{
+              minHeight: "100vh",
+              background: "linear-gradient(135deg,#FAF8F5,#F5E8E4,#EAF2EB)",
+              display: "flex",
+              alignItems: "center",
+              justifyContent: "center",
+              padding: 20,
+              fontFamily: "DM Sans, sans-serif",
+            }}
+          >
+            <div
+              style={{
+                background: "#fff",
+                borderRadius: 24,
+                padding: 40,
+                maxWidth: 680,
+                width: "100%",
+                boxShadow: "0 20px 60px rgba(44,36,32,0.15)",
+              }}
+            >
+              <div style={{ textAlign: "center", marginBottom: 28 }}>
+                <div
+                  style={{
+                    fontFamily: "Cormorant Garamond, serif",
+                    fontSize: "2.2rem",
+                    color: "#8B4A38",
+                    marginBottom: 4,
+                  }}
+                >
+                  🌸 FloriNuntă
+                </div>
+                <div
+                  style={{
+                    fontSize: 13,
+                    color: "#8A7A74",
+                    letterSpacing: "0.08em",
+                    textTransform: "uppercase",
+                  }}
+                >
+                  Setup Bază de Date Supabase
+                </div>
+              </div>
+
+              <div
+                style={{
+                  background: "#F5E8E4",
+                  borderRadius: 12,
+                  padding: "14px 18px",
+                  marginBottom: 20,
+                  fontSize: 13,
+                  color: "#8B4A38",
+                  border: "1px solid rgba(139,74,56,0.2)",
+                }}
+              >
+                ⚠️ <strong>Fișierul HTML nu este configurat.</strong> Urmează
+                pașii de mai jos, apoi redeschide fișierul.
+              </div>
+
+              <div style={{ marginBottom: 20 }}>
+                <div
+                  style={{
+                    fontWeight: 600,
+                    fontSize: 14,
+                    marginBottom: 10,
+                    color: "#2C2420",
+                  }}
+                >
+                  Pasul 1 — Creează proiectul Supabase
+                </div>
+                <div
+                  style={{ fontSize: 13, color: "#8A7A74", marginBottom: 8 }}
+                >
+                  Mergi la{" "}
+                  <a
+                    href="https://supabase.com"
+                    target="_blank"
+                    style={{ color: "#C8705A" }}
+                  >
+                    supabase.com
+                  </a>{" "}
+                  → <strong>New Project</strong> → copiază{" "}
+                  <strong>Project URL</strong> și{" "}
+                  <strong>anon public key</strong> din <em>Settings → API</em>.
+                </div>
+                <div style={{ fontSize: 13, color: "#8A7A74" }}>
+                  Deschide fișierul HTML în notepad și înlocuiește:
+                </div>
+                <div
+                  style={{
+                    background: "#1e1e1e",
+                    color: "#d4d4d4",
+                    borderRadius: 8,
+                    padding: "12px 16px",
+                    marginTop: 8,
+                    fontSize: 12,
+                    fontFamily: "monospace",
+                    lineHeight: 1.6,
+                  }}
+                >
+                  <span style={{ color: "#9cdcfe" }}>SUPABASE_URL</span> ={" "}
+                  <span style={{ color: "#ce9178" }}>
+                    'https://XXXX.supabase.co'
+                  </span>
+                  <br />
+                  <span style={{ color: "#9cdcfe" }}>SUPABASE_KEY</span> ={" "}
+                  <span style={{ color: "#ce9178" }}>'eyJhbGciOiJI...'</span>
+                </div>
+              </div>
+
+              <div style={{ marginBottom: 20 }}>
+                <div
+                  style={{
+                    fontWeight: 600,
+                    fontSize: 14,
+                    marginBottom: 10,
+                    color: "#2C2420",
+                  }}
+                >
+                  Pasul 2 — Creează tabelele (SQL Editor în Supabase)
+                </div>
+                <div style={{ position: "relative" }}>
+                  <textarea
+                    readOnly
+                    value={sqlScript}
+                    style={{
+                      width: "100%",
+                      height: 160,
+                      fontFamily: "monospace",
+                      fontSize: 11,
+                      background: "#1e1e1e",
+                      color: "#d4d4d4",
+                      border: "none",
+                      borderRadius: 8,
+                      padding: "12px 16px",
+                      resize: "none",
+                      lineHeight: 1.5,
+                    }}
+                  />
+                  <button
+                    onClick={() => {
+                      navigator.clipboard.writeText(sqlScript);
+                    }}
+                    style={{
+                      position: "absolute",
+                      top: 8,
+                      right: 8,
+                      background: "rgba(200,112,90,0.15)",
+                      color: "#C8705A",
+                      border: "1px solid rgba(200,112,90,0.3)",
+                      borderRadius: 6,
+                      padding: "4px 10px",
+                      fontSize: 11,
+                      cursor: "pointer",
+                    }}
+                  >
+                    📋 Copiază
+                  </button>
+                </div>
+              </div>
+
+              <div>
+                <div
+                  style={{
+                    fontWeight: 600,
+                    fontSize: 14,
+                    marginBottom: 10,
+                    color: "#2C2420",
+                  }}
+                >
+                  Pasul 3 — Populează datele inițiale
+                </div>
+                <div
+                  style={{ fontSize: 13, color: "#8A7A74", marginBottom: 12 }}
+                >
+                  După ce ai configurat URL și KEY în fișier și ai creat
+                  tabelele, apasă butonul de mai jos{" "}
+                  <strong>o singură dată</strong> pentru a adăuga datele demo.
+                </div>
+                {err && (
+                  <div
+                    style={{
+                      background: "#FAECE7",
+                      color: "#D85A30",
+                      borderRadius: 8,
+                      padding: "10px 14px",
+                      fontSize: 12,
+                      marginBottom: 12,
+                      border: "1px solid rgba(216,90,48,0.2)",
+                    }}
+                  >
+                    {err}
+                  </div>
+                )}
+                {done && (
+                  <div
+                    style={{
+                      background: "#E1F5EE",
+                      color: "#1D9E75",
+                      borderRadius: 8,
+                      padding: "10px 14px",
+                      fontSize: 12,
+                      marginBottom: 12,
+                    }}
+                  >
+                    ✓ Date adăugate cu succes! Se reîncarcă...
+                  </div>
+                )}
+                <button
+                  onClick={handleSeed}
+                  disabled={seeding || done}
+                  style={{
+                    background: "#C8705A",
+                    color: "#fff",
+                    border: "none",
+                    borderRadius: 8,
+                    padding: "12px 24px",
+                    fontSize: 14,
+                    fontWeight: 600,
+                    cursor: "pointer",
+                    width: "100%",
+                    opacity: seeding || done ? 0.7 : 1,
+                  }}
+                >
+                  {seeding
+                    ? "⏳ Se populează..."
+                    : done
+                      ? "✓ Gata!"
+                      : "🚀 Populează date inițiale"}
+                </button>
+              </div>
+            </div>
+          </div>
+        );
+      }
+
       // ======================== MAIN APP ========================
       function App() {
-        const [db, update] = useDB();
+        const [db, update, loading, dbError, fetchDB] = useDB();
         const [user, setUser] = useState(() => {
-          const saved = sessionStorage.getItem("currentUser");
-          return saved ? JSON.parse(saved) : null;
+          try {
+            const s = sessionStorage.getItem("fn_user");
+            return s ? JSON.parse(s) : null;
+          } catch {
+            return null;
+          }
         });
         const [page, setPage] = useState("dashboard");
-        const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
         const toast = useToasts();
+
+        // Show setup screen if not configured
+        // Start the app directly without the initial setup screen.
+
+        // Loading
+        if (loading)
+          return (
+            <div
+              style={{
+                minHeight: "100vh",
+                display: "flex",
+                alignItems: "center",
+                justifyContent: "center",
+                background: "linear-gradient(135deg,#FAF8F5,#F5E8E4)",
+                flexDirection: "column",
+                gap: 16,
+              }}
+            >
+              <div
+                style={{
+                  fontFamily: "Cormorant Garamond, serif",
+                  fontSize: "2.4rem",
+                  color: "var(--rose-dark)",
+                }}
+              >
+                🌸 FloriNuntă
+              </div>
+              <div
+                style={{
+                  fontSize: 14,
+                  color: "var(--text-muted)",
+                  display: "flex",
+                  alignItems: "center",
+                  gap: 8,
+                }}
+              >
+                <span
+                  style={{
+                    display: "inline-block",
+                    width: 16,
+                    height: 16,
+                    border: "2px solid var(--rose)",
+                    borderTopColor: "transparent",
+                    borderRadius: "50%",
+                    animation: "spin 0.8s linear infinite",
+                  }}
+                ></span>
+                Se conectează la Supabase...
+              </div>
+              <style>{`@keyframes spin { to { transform: rotate(360deg); } }`}</style>
+            </div>
+          );
+
+        // DB error (misconfigured)
+        if (dbError)
+          return (
+            <div
+              style={{
+                minHeight: "100vh",
+                display: "flex",
+                alignItems: "center",
+                justifyContent: "center",
+                background: "linear-gradient(135deg,#FAF8F5,#F5E8E4)",
+                padding: 20,
+              }}
+            >
+              <div
+                style={{
+                  background: "#fff",
+                  borderRadius: 20,
+                  padding: 36,
+                  maxWidth: 480,
+                  textAlign: "center",
+                  boxShadow: "0 20px 60px rgba(44,36,32,0.15)",
+                  fontFamily: "DM Sans, sans-serif",
+                }}
+              >
+                <div style={{ fontSize: "2.5rem", marginBottom: 12 }}>⚠️</div>
+                <div
+                  style={{
+                    fontFamily: "Cormorant Garamond, serif",
+                    fontSize: "1.6rem",
+                    color: "var(--rose-dark)",
+                    marginBottom: 12,
+                  }}
+                >
+                  Eroare conexiune Supabase
+                </div>
+                <div
+                  style={{
+                    fontSize: 12,
+                    color: "#8A7A74",
+                    background: "#f5f5f5",
+                    borderRadius: 8,
+                    padding: "10px 14px",
+                    marginBottom: 20,
+                    fontFamily: "monospace",
+                    textAlign: "left",
+                    wordBreak: "break-all",
+                  }}
+                >
+                  {dbError}
+                </div>
+                <div
+                  style={{ fontSize: 13, color: "#8A7A74", marginBottom: 16 }}
+                >
+                  Verifică că URL-ul și KEY-ul Supabase sunt corecte în fișier,
+                  și că tabelele au fost create (SQL din Pasul 2).
+                </div>
+                <button
+                  onClick={() => window.location.reload()}
+                  style={{
+                    background: "#C8705A",
+                    color: "#fff",
+                    border: "none",
+                    borderRadius: 8,
+                    padding: "10px 22px",
+                    cursor: "pointer",
+                    fontWeight: 600,
+                  }}
+                >
+                  Reîncearcă
+                </button>
+              </div>
+            </div>
+          );
 
         function handleLogin(u) {
           setUser(u);
-          sessionStorage.setItem("currentUser", JSON.stringify(u));
+          sessionStorage.setItem("fn_user", JSON.stringify(u));
           setPage(u.role === "worker" ? "mywork" : "dashboard");
-          setMobileMenuOpen(false);
         }
-
         function handleLogout() {
           setUser(null);
-          sessionStorage.removeItem("currentUser");
-          setMobileMenuOpen(false);
+          sessionStorage.removeItem("fn_user");
         }
 
-        function handlePageChange(nextPage) {
-          setPage(nextPage);
-          setMobileMenuOpen(false);
-        }
-
-        if (!user) return <LoginPage onLogin={handleLogin} />;
+        if (!user) return <LoginPage onLogin={handleLogin} db={db} />;
 
         function renderPage() {
-          const props = { db, update, user, toast, onPage: handlePageChange };
+          const props = { db, update, fetchDB, user, toast, onPage: setPage };
           if (page === "dashboard") return <Dashboard {...props} />;
           if (page === "projects") return <ProjectsPage {...props} />;
           if (page === "calendar") return <CalendarPage {...props} />;
@@ -5511,16 +5961,8 @@
             <Sidebar
               user={user}
               page={page}
-              onPage={handlePageChange}
+              onPage={setPage}
               onLogout={handleLogout}
-            />
-            <MobileNav
-              user={user}
-              page={page}
-              onPage={handlePageChange}
-              onLogout={handleLogout}
-              menuOpen={mobileMenuOpen}
-              setMenuOpen={setMobileMenuOpen}
             />
             <main className="main-content">{renderPage()}</main>
             <ToastContainer toasts={toast.toasts} remove={toast.remove} />
